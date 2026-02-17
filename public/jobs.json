@@ -1,0 +1,66 @@
+[
+    {
+        "id": "1",
+        "title": "Senior Frontend Engineer",
+        "department": "Engineering",
+        "location": "Remote",
+        "type": "Full-time",
+        "description": "Build scalable web applications using React and TypeScript."
+    },
+    {
+        "id": "2",
+        "title": "Product Designer",
+        "department": "Design",
+        "location": "New York",
+        "type": "Full-time",
+        "description": "Design intuitive user experiences for our core products."
+    },
+    {
+        "id": "3",
+        "title": "Marketing Manager",
+        "department": "Marketing",
+        "location": "London",
+        "type": "Contract",
+        "description": "Lead marketing campaigns and drive brand awareness."
+    },
+    {
+        "id": "4",
+        "title": "Backend Engineer",
+        "department": "Engineering",
+        "location": "Remote",
+        "type": "Full-time",
+        "description": "Build robust APIs and microservices using Node.js."
+    },
+    {
+        "id": "5",
+        "title": "UX Researcher",
+        "department": "Design",
+        "location": "Remote",
+        "type": "Contract",
+        "description": "Conduct user research to inform product decisions."
+    },
+    {
+        "id": "6",
+        "title": "DevOps Engineer",
+        "department": "Engineering",
+        "location": "New York",
+        "type": "Full-time",
+        "description": "Manage infrastructure and deployment pipelines."
+    },
+    {
+        "id": "7",
+        "title": "Content Writer",
+        "department": "Marketing",
+        "location": "Remote",
+        "type": "Contract",
+        "description": "Create compelling content for blogs and social media."
+    },
+    {
+        "id": "8",
+        "title": "Visual Designer",
+        "department": "Design",
+        "location": "London",
+        "type": "Full-time",
+        "description": "Create beautiful visual designs and brand assets."
+    }
+]
